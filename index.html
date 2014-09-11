@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Neon Sign</title>
+  <style>
+    body { background: #000; height: 100vh; margin: 0; display: flex; justify-content: center; align-items: center; }
+    .neon { font-size: 3em; color: #fff; text-shadow: 0 0 10px #f0f, 0 0 20px #f0f, 0 0 30px #f0f, 0 0 40px #f0f; animation: flicker 1.5s infinite alternate; }
+    @keyframes flicker { 0%,100% { opacity: 1; } 50% { opacity: 0.8; } }
+  </style>
+</head>
+<body>
+  <div class="neon">OPEN</div>
+</body>
+</html>
